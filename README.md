@@ -1,139 +1,136 @@
-🚀 AI-Powered Resume Builder (Full-Stack)
+# 🚀 AI-Powered Resume Builder
 
-A production-ready, full-stack Resume Builder web application that allows users to create, manage, enhance, and export professional resumes using modern web technologies and AI assistance.
+A **production-ready, full-stack Resume Builder web application** that enables users to create, manage, enhance, and export professional resumes using modern technologies and AI assistance.
 
-This system combines secure authentication, dynamic resume building, AI-powered content improvement, and PDF export into a polished, responsive application.
+This project integrates **secure authentication**, **dynamic resume creation**, **AI-powered writing enhancement**, and **PDF export** into a polished, responsive platform.
 
-🌟 Key Highlights
+---
 
-Full CRUD Resume Management
+## 🌟 Key Features
 
-Secure Authentication (Email + Google OAuth)
+- Full CRUD Resume Management  
+- Secure Authentication (Email + Google OAuth)  
+- AI Resume Enhancement (Google Gemini AI)  
+- 3 Professional Resume Templates  
+- One-Click PDF Export  
+- Fully Responsive Design  
+- Dark Mode Support  
+- Production-Ready Architecture  
 
-AI Resume Enhancement (Gemini AI)
+---
 
-3 Professional Resume Templates
+## 🧱 Tech Stack
 
-One-Click PDF Export
+| Layer | Technology |
+|------|------------|
+| Frontend | React 19, Vite 6 |
+| Styling | Tailwind CSS 3.4 |
+| Backend | Supabase (PostgreSQL + Auth) |
+| AI | Google Gemini AI API |
+| Forms | React Hook Form |
+| Routing | React Router DOM 7 |
+| Animations | GSAP, Framer Motion |
+| PDF Export | jsPDF, html2canvas |
+| Icons | Lucide React |
 
-Fully Responsive + Dark Mode
+---
 
-Production-ready architecture
+## 🔐 Authentication System
 
-🧱 Tech Stack
-Layer	Technology
-Frontend	React 19, Vite 6
-Styling	Tailwind CSS 3.4
-Backend	Supabase (PostgreSQL + Auth)
-AI	Google Gemini AI API
-Forms	React Hook Form
-Routing	React Router DOM 7
-Animations	GSAP, Framer Motion
-PDF Export	jsPDF + html2canvas
-Icons	Lucide React
-🔐 Authentication Features
+- Email/Password Signup & Login  
+- Google OAuth Integration  
+- Forgot Password Flow  
+- Protected Routes  
+- Session Management  
 
-Email/Password Sign Up & Login
+---
 
-Google OAuth Integration
+## 📝 Resume Builder Modules
 
-Forgot Password Flow
+Users can dynamically add and edit:
 
-Protected Routes
+- Personal Information  
+- Professional Summary  
+- Work Experience (multiple entries)  
+- Education  
+- Skills  
+- Projects  
+- Certifications  
+- Languages  
 
-Session Management
+---
 
-📝 Resume Builder Features
+## 🎨 Resume Templates
 
-Users can dynamically create and manage:
-
-Personal Information
-
-Professional Summary
-
-Work Experience (multiple entries)
-
-Education
-
-Skills
-
-Projects
-
-Certifications
-
-Languages
-
-🎨 Resume Templates
-
-ATS-Friendly Template – Optimized for applicant tracking systems
-
-Modern Template – Stylish layout with color accents
-
-Professional Template – Two-column corporate format
+1. **ATS-Friendly Template** — Optimized for Applicant Tracking Systems  
+2. **Modern Template** — Clean layout with color accents  
+3. **Professional Template** — Two-column corporate design  
 
 Features:
+- Real-time preview  
+- Instant template switching  
 
-Real-time preview
+---
 
-Template switching
+## 🤖 AI Enhancement (Gemini AI)
 
-🤖 AI Enhancement (Gemini)
+- Improve professional summaries  
+- Enhance work experience descriptions  
+- Generate skill suggestions  
+- ATS optimization  
 
-Improve professional summaries
+---
 
-Enhance experience descriptions
+## 📥 PDF Export
 
-Suggest skills
+- High-quality resume download  
+- A4 formatted output  
+- One-click generation  
 
-ATS optimization
+---
 
-📥 PDF Export
+## 🔎 Search & Filter
 
-High-quality resume download
+- Search resumes by title  
+- Search by skills  
+- Filter by template  
+- Real-time results  
 
-Proper A4 formatting
+---
 
-One-click generation
+## 📱 UI/UX Features
 
-🔎 Search & Filter
+- Modern landing page  
+- Dark mode  
+- Fully responsive (Mobile → Desktop → Large screens)  
+- Smooth animations  
+- Professional design system  
 
-Search by resume title
+---
 
-Search by skills
+## 🗂 Project Structure
 
-Filter by template
-
-Real-time results
-
-📱 UI/UX Features
-
-Modern landing page
-
-Dark mode
-
-Fully responsive (mobile → large screens)
-
-Smooth animations
-
-Professional design system
-
-🗂 Project Structure
 resume-builder/
 ├── src/
-│   ├── components/
-│   ├── config/
-│   ├── pages/
-│   ├── services/
-│   ├── utils/
-│   ├── App.jsx
-│   └── main.jsx
+│ ├── components/
+│ ├── config/
+│ ├── pages/
+│ ├── services/
+│ ├── utils/
+│ ├── App.jsx
+│ └── main.jsx
 ├── database/schema.sql
 ├── public/
 ├── package.json
 └── vite.config.js
 
-⚙️ Installation Guide
-1️⃣ Install Dependencies
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Install Dependencies
+```bash
 cd resume-builder
 npm install
 
@@ -141,9 +138,9 @@ npm install
 
 Create account at Supabase
 
-Create a new project
+Create new project
 
-Copy Project URL + Anon Key
+Copy Project URL and Anon Key
 
 Run SQL from database/schema.sql
 
@@ -151,19 +148,17 @@ Run SQL from database/schema.sql
 
 Visit Google AI Studio
 
-Generate API Key
+Generate an API key
 
-4️⃣ Configure Environment
+4️⃣ Configure Environment Variables
+
 cp .env.example .env
 
-
-Add your Supabase + Gemini credentials.
+Add Supabase and Gemini credentials inside .env.
 
 5️⃣ Run the App
+
 npm run dev
-
-
-Open: http://localhost:3000
 
 🔒 Security
 
@@ -200,7 +195,7 @@ Minified assets
 
 Optimized rendering
 
-📚 Documentation Included
+📚 Documentation
 
 README.md
 
@@ -224,3 +219,9 @@ LICENSE
 ✅ Fully Responsive
 ✅ Secure
 ✅ AI Integrated
+
+👨‍💻 Author
+
+Developed as a full-stack modern web application demonstrating real-world best practices in UI/UX, authentication, AI integration, and scalable architecture.
+
+⭐ If you find this project useful, consider giving it a star!
